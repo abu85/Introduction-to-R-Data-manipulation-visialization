@@ -1,0 +1,10 @@
+penguin_id,species,island,bill_length_mm,body_mass_g
+P001,Adelie,Torgersen,39.1,3750
+P002,adelie,torgersen,36.7,3200
+P003,CHINSTRAP,Dream,46.5,3500
+p004,Gentoo,Biscoe,45.0 45.1 45.5,5500 5230 5250
+P005,Adelie,Torgersen,38.9,3800
+P006,chinstrap,Dream,51.3,3250
+P007,Gentoo,biscoe,NA,5700
+P008,NA,Dream,44.1,NA
+P009,Adelie,Torgersen,35.7,3450
